@@ -2,25 +2,17 @@
 
 Menu-driven daily planning CLI that syncs with Notion.
 
-```
-  📅 March 2, 2026 (Mon)
+### CLI Dashboard
 
-  ── Top Priorities ─────────────────────
-  1. Ship feature X
-  2. Review PRs
-  3. (empty)
+![CLI Dashboard](screenshots/cli-dashboard.png)
 
-  ── Other Tasks ────────────────────────
-  • Reply to emails
-  • Update docs
+### Notion Database (all daily entries)
 
-  ──────────────────────────────────────
+![Notion Database](screenshots/notion-database.png)
 
-  [p] Set/edit priorities    [t] Add/edit tasks
-  [r] Reorder priorities     [w] Reflect
-  [h] Add thought            [s] Save to Notion
-  [q] Quit
-```
+### Notion Page Template (single day)
+
+![Notion Template](screenshots/notion-template.png)
 
 ## Prerequisites
 
