@@ -1,0 +1,13 @@
+{
+  "name": "daily-cli",
+  "version": "1.0.0",
+  "description": "Morning planning CLI that writes to Notion",
+  "main": "index.js",
+  "bin": {
+    "daily": "./index.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.0",
+    "dotenv": "^16.4.0"
+  }
+}
